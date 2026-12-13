@@ -3,11 +3,11 @@ import "./globals.css";
 export const metadata = {
   title: "Awesome Agent Skills for Solo Founders",
   description:
-    "A multilingual knowledge base of 81 curated AI agent skills, startup playbooks, and agent infrastructure repos for solo founders.",
+    "A multilingual knowledge base of 82 curated AI agent skills, startup playbooks, and agent infrastructure repos for solo founders.",
   openGraph: {
     title: "Awesome Agent Skills for Solo Founders",
     description:
-      "81 curated skills across business diagnostics, YC playbooks, GTM, team workflows, and agent infrastructure.",
+      "82 curated skills across business diagnostics, YC playbooks, GTM, team workflows, and agent infrastructure.",
     type: "website"
   }
 };

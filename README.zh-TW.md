@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/AI%20Native-%E2%9C%85-active" alt="AI Native" />
   <img src="https://img.shields.io/badge/Build%20in%20Public-%E2%9C%85-shipping" alt="Build in Public" />
   <img src="https://img.shields.io/badge/Tracks-6-blue" alt="6 Tracks" />
-  <img src="https://img.shields.io/badge/Repos-81-green" alt="81 Repos" />
+  <img src="https://img.shields.io/badge/Repos-82-green" alt="82 Repos" />
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@
 ## 為什麼需要這份清單？
 
 - **涵蓋從驗證到上線的創業流程**：idea、市場、PRD、MVP、GTM、成長。
-- **81 個精選 repo**：不是泛泛的 AI 工具清單，而是適合 Solo Founder 的工作系統。
+- **82 個精選 repo**：不是泛泛的 AI 工具清單，而是適合 Solo Founder 的工作系統。
 - **AI Native 工作方式**：把 Agent 當成研究員、產品經理、工程師、成長助理與自動化平台。
 - **節省大量試錯時間**：先從成熟技能與 playbook 開始，再依照業務場景組合。
 
@@ -83,6 +83,7 @@
 | 2 | **LaunchStack** | Startup Accelerator Engine，基於 Next.js + LangChain | ⭐ 807 | [Deodat-Lawson/LaunchStack](https://github.com/Deodat-Lawson/LaunchStack) |
 | 3 | **the-startup** | Agentic startup command center | ⭐ 258 | [rsmdt/the-startup](https://github.com/rsmdt/the-startup) |
 | 4 | **YC-alum-ai-tools** | YC 校友 AI 工具集合 | ⭐ 196 | [sidhq/YC-alum-ai-tools](https://github.com/sidhq/YC-alum-ai-tools) |
+| 5 | **Creditable** | 查詢投資機構的提案方式，經創辦人確認後向 Creditable 提交專案 | ⭐ 0 | [FlicLabs/creditable-mcp](https://github.com/FlicLabs/creditable-mcp) |
 
 ### Tier 3：頂尖 AI 人物與方法論 IP
 

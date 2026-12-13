@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/AI%20Native-%E2%9C%85-active" alt="AI Native" />
   <img src="https://img.shields.io/badge/Build%20in%20Public-%E2%9C%85-shipping" alt="Build in Public" />
   <img src="https://img.shields.io/badge/Tracks-6-blue" alt="6 Tracks" />
-  <img src="https://img.shields.io/badge/Repos-81-green" alt="81 Repos" />
+  <img src="https://img.shields.io/badge/Repos-82-green" alt="82 Repos" />
 </p>
 
 <p align="center">
@@ -64,7 +64,7 @@ English is the canonical version of this repository. The localized editions mirr
 ## Why You Need These Skills?
 
 - ✅ **Comprehensive business diagnostics** — from idea to execution  
-- ✅ **81 curated skills, playbooks, and agent-platform repos**
+- ✅ **82 curated skills, playbooks, and agent-platform repos**
 - ✅ **AI-native startup methodologies**  
 - ✅ **Save 1,000+ hours of research**  
 - ✅ **Expert-level quality, automated execution**
@@ -108,6 +108,7 @@ English is the canonical version of this repository. The localized editions mirr
 | 2 | **LaunchStack** | Startup Accelerator Engine — Next.js + LangChain accelerator | ⭐ 807 | [Deodat-Lawson/LaunchStack](https://github.com/Deodat-Lawson/LaunchStack) |
 | 3 | **the-startup** | Agentic startup command center — all-in-one startup kit | ⭐ 258 | [rsmdt/the-startup](https://github.com/rsmdt/the-startup) |
 | 4 | **YC-alum-ai-tools** | YC alumni AI tools collection curated by founders | ⭐ 196 | [sidhq/YC-alum-ai-tools](https://github.com/sidhq/YC-alum-ai-tools) |
+| 5 | **Creditable** | Find investor pitch instructions and submit a project to Creditable with founder approval | ⭐ 0 | [FlicLabs/creditable-mcp](https://github.com/FlicLabs/creditable-mcp) |
 
 ### Tier 3: Top AI People IP *(Learn from the Best)*
 

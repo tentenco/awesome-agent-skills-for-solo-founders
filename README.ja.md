@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/AI%20Native-%E2%9C%85-active" alt="AI Native" />
   <img src="https://img.shields.io/badge/Build%20in%20Public-%E2%9C%85-shipping" alt="Build in Public" />
   <img src="https://img.shields.io/badge/Tracks-6-blue" alt="6 Tracks" />
-  <img src="https://img.shields.io/badge/Repos-81-green" alt="81 Repos" />
+  <img src="https://img.shields.io/badge/Repos-82-green" alt="82 Repos" />
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 
 ## 言語について
 
-英語版 [README.md](./README.md) がメイン版です。このページは日本語ローカライズ版で、同じ 81 件のリポジトリを日本語で把握できるようにしています。
+英語版 [README.md](./README.md) がメイン版です。このページは日本語ローカライズ版で、同じ 82 件のリポジトリを日本語で把握できるようにしています。
 
 | 言語 | ファイル | ステータス |
 |------|----------|------------|
@@ -42,7 +42,7 @@
 ## なぜこのリストが必要か
 
 - **検証からローンチまでをカバー**：idea、市場調査、PRD、MVP、GTM、成長施策。
-- **81 件の厳選リポジトリ**：単なる AI ツール集ではなく、Solo Founder 向けの実務スタック。
+- **82 件の厳選リポジトリ**：単なる AI ツール集ではなく、Solo Founder 向けの実務スタック。
 - **AI Native な働き方**：Agent をリサーチャー、PM、エンジニア、成長担当、オートメーション基盤として使う。
 - **探索コストを下げる**：成熟した skills と playbooks から始め、事業フェーズに合わせて組み合わせる。
 
@@ -83,6 +83,7 @@
 | 2 | **LaunchStack** | Next.js + LangChain ベースの Startup Accelerator Engine | ⭐ 807 | [Deodat-Lawson/LaunchStack](https://github.com/Deodat-Lawson/LaunchStack) |
 | 3 | **the-startup** | Agentic startup command center | ⭐ 258 | [rsmdt/the-startup](https://github.com/rsmdt/the-startup) |
 | 4 | **YC-alum-ai-tools** | YC alumni による AI ツール集 | ⭐ 196 | [sidhq/YC-alum-ai-tools](https://github.com/sidhq/YC-alum-ai-tools) |
+| 5 | **Creditable** | 投資家ごとの応募方法を調べ、創業者の承認を得て Creditable にプロジェクトを提出 | ⭐ 0 | [FlicLabs/creditable-mcp](https://github.com/FlicLabs/creditable-mcp) |
 
 ### Tier 3：トップ AI 人材の IP と方法論
 

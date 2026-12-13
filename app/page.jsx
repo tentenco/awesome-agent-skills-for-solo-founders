@@ -60,7 +60,7 @@ const tracks = [
     id: "accelerators",
     tier: "Tier 2",
     label: "YC / accelerators",
-    count: 4,
+    count: 5,
     signal: "Startup method",
     color: "yellow"
   },
@@ -277,7 +277,7 @@ export default function Page() {
 
         <div className="sidebar-note">
           <ShieldCheck size={18} />
-          <span>Canonical catalog: 81 curated repos across 6 founder tracks.</span>
+          <span>Canonical catalog: 82 curated repos across 6 founder tracks.</span>
         </div>
       </aside>
 
@@ -315,7 +315,7 @@ export default function Page() {
               </p>
             </div>
             <div className="hero-metrics">
-              <Metric value="81" label="Repos curated" />
+              <Metric value="82" label="Repos curated" />
               <Metric value="6" label="Tracks mapped" />
               <Metric value="4" label="Languages live" />
             </div>
@@ -455,7 +455,7 @@ export default function Page() {
             <h2>Use the repository as the source of truth.</h2>
             <p>
               The dashboard is a polished entry point. The GitHub repo contains
-              the complete 81-repo multilingual catalog and contribution path.
+              the complete 82-repo multilingual catalog and contribution path.
             </p>
           </div>
           <a className="primary-button" href={repoBase}>

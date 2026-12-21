@@ -108,6 +108,7 @@ English is the canonical version of this repository. The localized editions mirr
 | 2 | **LaunchStack** | Startup Accelerator Engine — Next.js + LangChain accelerator | ⭐ 807 | [Deodat-Lawson/LaunchStack](https://github.com/Deodat-Lawson/LaunchStack) |
 | 3 | **the-startup** | Agentic startup command center — all-in-one startup kit | ⭐ 258 | [rsmdt/the-startup](https://github.com/rsmdt/the-startup) |
 | 4 | **YC-alum-ai-tools** | YC alumni AI tools collection curated by founders | ⭐ 196 | [sidhq/YC-alum-ai-tools](https://github.com/sidhq/YC-alum-ai-tools) |
+| [ReMynd](https://remyndai.com) | - | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - | - |
 
 ### Tier 3: Top AI People IP *(Learn from the Best)*
 

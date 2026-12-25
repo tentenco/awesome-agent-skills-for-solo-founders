@@ -130,6 +130,7 @@ English is the canonical version of this repository. The localized editions mirr
 | 5 | **md2wechat-skill** | Markdown-to-WeChat publishing workflow for content distribution | ⭐ 2K | [geekjourneyx/md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) |
 | 6 | **AK-Threads-booster** | Threads engagement booster — content growth & distribution | ⭐ 192 | [akseolabs-seo/AK-Threads-booster](https://github.com/akseolabs-seo/AK-Threads-booster) |
 | 7 | **pinme** | One-command frontend deployment with Claude Code Skills support | ⭐ 3.2K | [glitternetwork/pinme](https://github.com/glitternetwork/pinme) |
+| 8 | **leadsets-skills** | GTM skills for AI agents: B2B prospect lists, contact enrichment and email verification, account research and CRM cleanup | - | [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) |
 
 ### Tier 5: Team / Role Playbooks *(1 Person = 1 Team)*
 
